@@ -1,5 +1,14 @@
-## Hi there 👋
+# Hi, I'm Mandar Gade👋
 
+Backend enthusiast crafting APIs with Spring Boot & SQL. Diving into AI with Hugging Face and sharpening DSA skills for competitive programming. 🚀
+
+## 🛠️ Skills
+- **Languages**: Java, C++, JavaScript, SQL
+- **Frameworks & Tools**: Spring Boot, React, PostgreSQL
+- **Other**: Data Structures & Algorithms, REST API Design, Git
+
+## TL;DR
+Trying to revive my GitHub profile bit by bit.
 <!--
 **mandargade001/mandargade001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
